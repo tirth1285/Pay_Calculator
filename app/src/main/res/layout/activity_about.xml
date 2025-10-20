@@ -17,7 +17,7 @@
         android:id="@+id/tvName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Dhairya Gohel"
+        android:text="Tirth Rabadiya"
         android:textSize="18sp"
         android:paddingBottom="8dp"/>
 
@@ -25,7 +25,7 @@
         android:id="@+id/tvStudentId"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Student ID: 101513410"
+        android:text="Student ID: 101505258"
         android:textSize="18sp"/>
 
     <TextView
